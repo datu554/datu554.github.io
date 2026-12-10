@@ -8,10 +8,10 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Mala Vida | Eventos y experiencias VIP">
     <meta property="og:description" content="Descubre las sesiones de Mala Vida y consulta las opciones de entradas y reservas VIP.">
+
     <title>Mala Vida | Eventos, entradas y experiencias VIP</title>
     <link rel="stylesheet" href="CSS/principal.css">
     <link rel="icon" type="image/png" href="img/Logo_MALA_VIDA.png">
-
 </head>
 
 <body>
@@ -21,9 +21,7 @@
         <nav aria-label="Menú principal">
             <a href="#eventos">EVENTOS</a>
             <a href="#contacto">CONTACTO</a>
-
             <a href="index.html" class="marca">MALA VIDA</a>
-
             <a href="#entradas">ENTRADAS</a>
             <a href="#vip">VIP</a>
         </nav>
@@ -32,10 +30,12 @@
     <main id="contenido" itemscope itemtype="https://schema.org/WebPage">
         <meta itemprop="name" content="Mala Vida: eventos, entradas y experiencias VIP">
         <meta itemprop="description" content="Descubre las sesiones de Mala Vida y consulta las opciones de entradas y reservas VIP.">
-        <section class="datos-club" itemscope itemtype="https://schema.org/NightClub">
+
+        <div class="datos-club" itemscope itemtype="https://schema.org/NightClub">
             <meta itemprop="name" content="Mala Vida">
             <meta itemprop="description" content="Discoteca de reggaetón y música comercial">
-        </section>
+        </div>
+
         <section class="portada">
             <video autoplay muted loop playsinline class="video-fondo" aria-hidden="true">
                 <source src="video/fondo.mp4.mp4" type="video/mp4">
@@ -62,39 +62,39 @@
 
             <div class="tarjetas" itemscope itemtype="https://schema.org/ItemList">
                 <meta itemprop="name" content="Sesiones presentadas en Mala Vida">
-                    <article itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><meta itemprop="position" content="1"><div itemprop="item" itemscope itemtype="https://schema.org/Event">
+
+                <article itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <meta itemprop="position" content="1">
+                    <div itemprop="item" itemscope itemtype="https://schema.org/Event">
                         <meta itemprop="name" content="Hasta el Amanecer">
                         <span>REGGAETÓN</span>
                         <h3>Hasta el AMANECER</h3>
-                        <p>Los mejores temazos de reggaetón, clásicos y novedades para bailar sin parar hasta que salga
-                            el sol.</p>
+                        <p>Los mejores temazos de reggaetón, clásicos y novedades para bailar sin parar hasta que salga el sol.</p>
                         <img src="img/el_amanecer.png" alt="Cartel de la fiesta Hasta el Amanecer" loading="lazy">
+                    </div>
+                </article>
 
-                    </div></article>
-               
-
-            
-                    <article itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><meta itemprop="position" content="2"><div itemprop="item" itemscope itemtype="https://schema.org/Event">
+                <article itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <meta itemprop="position" content="2">
+                    <div itemprop="item" itemscope itemtype="https://schema.org/Event">
                         <meta itemprop="name" content="Noche de JC Reyes">
                         <span>SESIONES ESPECIALES</span>
                         <h3>JC REYES</h3>
                         <p>Una noche muy especial con la actuación en directo de JC Reyes. Vive sus canciones.</p>
-                        <img src="img/JCReyes_Mala Vida.png" alt="Cartel de la noche de JC Reyes" loading="lazy">
+                        <img src="img/JCReyes_Mala_Vida.png" alt="Cartel de la noche de JC Reyes" loading="lazy">
+                    </div>
+                </article>
 
-                    </div></article>
-            
-
-                
-                    <article itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"><meta itemprop="position" content="3"><div itemprop="item" itemscope itemtype="https://schema.org/Event">
+                <article itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                    <meta itemprop="position" content="3">
+                    <div itemprop="item" itemscope itemtype="https://schema.org/Event">
                         <meta itemprop="name" content="Perreo sin freno">
                         <span>SESIONES ESPECIALES</span>
                         <h3>Perreo sin freno</h3>
-                        <p>Sesiones especiales, mucho perreo y los mejores ritmos urbanos. Cada noche, una experiencia
-                            diferente. ¿Te apuntas?</p>
-                        <img src="img/nocturno_Mala Vida.png" alt="Cartel de la sesión Perreo sin freno" loading="lazy">
-                    </div></article>
-                
-
+                        <p>Sesiones especiales, mucho perreo y los mejores ritmos urbanos. Cada noche, una experiencia diferente. ¿Te apuntas?</p>
+                        <img src="img/nocturno_Mala_Vida.png" alt="Cartel de la sesión Perreo sin freno" loading="lazy">
+                    </div>
+                </article>
             </div>
         </section>
 
@@ -107,14 +107,27 @@
                 <li>Actuaciones y noches especiales.</li>
                 <li>Reservas de espacios VIP para grupos.</li>
             </ul>
+
             <table>
                 <caption>Opciones para disfrutar de Mala Vida</caption>
-                <thead><tr><th scope="col">Opción</th><th scope="col">Información</th></tr></thead>
+                <thead>
+                    <tr>
+                        <th scope="col">Opción</th>
+                        <th scope="col">Información</th>
+                    </tr>
+                </thead>
                 <tbody>
-                    <tr><th scope="row">Entrada general</th><td>Consulta la disponibilidad de cada evento.</td></tr>
-                    <tr><th scope="row">Reserva VIP</th><td>Solicita información para tu grupo.</td></tr>
+                    <tr>
+                        <th scope="row">Entrada general</th>
+                        <td>Consulta la disponibilidad de cada evento.</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Reserva VIP</th>
+                        <td>Solicita información para tu grupo.</td>
+                    </tr>
                 </tbody>
             </table>
+
             <a href="#contacto" class="boton">CONSULTAR DISPONIBILIDAD</a>
         </section>
 
@@ -125,13 +138,16 @@
             <p>Tu grupo, vuestro espacio y una noche para recordar.</p>
             <a href="#contacto" class="boton">CONSULTAR RESERVAS</a>
         </section>
+
         <section id="nosotros" class="nosotros">
             <h2>SOBRE MALA VIDA</h2>
             <p>Mala Vida es un proyecto de discoteca dedicado al reggaetón, la música comercial y las noches para disfrutar con amigos. En esta web presentamos los eventos y las opciones de reserva VIP.</p>
         </section>
+
         <section class="formularios" id="contacto" aria-labelledby="titulo-contacto">
             <h2 id="titulo-contacto">CONTACTO</h2>
             <p>¿Tienes alguna duda? Contacta con nosotros.</p>
+
             <form action="mailto:info@malavida.es" method="post" enctype="text/plain">
                 <label for="nombre">Nombre</label>
                 <input id="nombre" type="text" name="nombre" autocomplete="name" required>
@@ -163,19 +179,22 @@
     </main>
 
     <footer class="pie">
-
         <h2>MALA VIDA</h2>
         <p>Síguenos en nuestras redes sociales</p>
+
         <div class="redes">
             <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a>
             <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
         </div>
+
         <p>Contacto: <a href="mailto:info@malavida.es">info@malavida.es</a></p>
+
         <nav class="enlaces-pie" aria-label="Enlaces del pie de página">
             <a href="#nosotros">Sobre nosotros</a>
             <a href="prive.html">Privacidad y aviso legal</a>
         </nav>
+
         <p>© 2026 Mala Vida - Todos los derechos reservados</p>
     </footer>
 </body>
