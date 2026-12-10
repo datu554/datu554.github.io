@@ -1,0 +1,306 @@
+body {
+    margin: 0;
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* eventos img */
+.tarjetas img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: top;
+    display: block;
+}
+
+/* Cabecera y menú */
+.cabecera {
+    background-color: black;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff0055;
+}
+
+.marca {
+    font-size: 24px;
+    letter-spacing: 5px;
+}
+
+/* Portada */
+.portada {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.vip .titulo {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* formularios*/
+.formularios {
+    width: 450px;
+    max-width: 90%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #181818;
+    color: white;
+    border-radius: 10px;
+}
+
+.formularios h2 {
+    text-align: center;
+    font-size: 28px;
+}
+
+.formularios p {
+    text-align: center;
+    color: lightgray;
+}
+
+.formularios form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formularios input,
+.formularios select,
+.formularios textarea {
+    padding: 10px;
+    background-color: #292929;
+    color: white;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.formularios textarea {
+    height: 80px;
+}
+
+.formularios button {
+    padding: 12px;
+    background-color: darkred;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.formularios button:hover {
+    background-color: red;
+}
+/* Redes etc*/
+.redes {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px;
+}
+
+.redes a {
+    color: white;
+    text-decoration: none;
+}
+
+.redes a:hover {
+    color: red;
+}
+
+
+
+
+
+/* Vídeo de fondo */
+.video-fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.5;
+}
+
+/* Texto por encima del vídeo */
+.contenido-portada {
+    position: relative;
+    padding: 60px 20px;
+}
+
+.logo {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+}
+
+h1 {
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+.contenido-portada p {
+    color: #dddddd;
+    line-height: 1.8;
+}
+
+/* Botones */
+.botones {
+    margin-top: 30px;
+}
+
+.boton {
+    display: inline-block;
+    border: 1px solid white;
+    padding: 15px 25px;
+    margin: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.destacado {
+    background-color: white;
+    color: black;
+}
+
+.boton:hover {
+    background-color: #ff0055;
+    border-color: #ff0055;
+    color: white;
+}
+
+.bajar {
+    position: absolute;
+    bottom: 20px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* Eventos */
+.eventos {
+    padding: 60px 25px;
+    text-align: center;
+}
+
+.etiqueta {
+    color: #ff0055;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.tarjetas article {
+    width: 300px;
+    max-width: 100%;
+    padding: 25px;
+    background-color: #141414;
+    border-top: 3px solid #ff0055;
+}
+
+
+.tarjetas span {
+    color: #ff0055;
+    font-size: 11px;
+}
+
+.tarjetas p {
+    color: #bbbbbb;
+    line-height: 1.6;
+}
+
+/* Zona VIP */
+.vip {
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 60px 25px;
+}
+
+.vip p {
+    line-height: 1.8;
+}
+
+.vip .boton {
+    color: black;
+    border-color: black;
+}
+
+.vip .boton:hover {
+    color: white;
+    border-color: #ff0055;
+}
+
+/* Pie de página */
+footer {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+footer p,
+footer small {
+    color: #aaaaaa;
+}
+/* Secciones adicionales y mejoras de accesibilidad */
+.entradas, .nosotros { padding: 55px 25px; text-align: center; }
+.entradas { background: #141414; }
+.entradas ul { max-width: 470px; margin: 20px auto; text-align: left; line-height: 1.8; }
+.entradas table { width: min(100%, 620px); margin: 25px auto; border-collapse: collapse; text-align: left; }
+.entradas caption { padding: 12px; font-weight: bold; }
+.entradas th, .entradas td { padding: 12px; border: 1px solid #888; }
+.nosotros p { max-width: 680px; margin: auto; line-height: 1.7; }
+.formularios label { text-align: left; }
+.formularios .consentimiento { display: flex; align-items: flex-start; gap: 8px; line-height: 1.5; }
+.formularios .consentimiento input { margin-top: 5px; }
+.formularios .consentimiento a, .enlaces-pie a { text-decoration: underline; }
+.formularios .nota-formulario { margin: 0; font-size: 13px; }
+.enlaces-pie { display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid #ff0055; outline-offset: 3px;
+}
+.saltar { position: absolute; left: -9999px; top: 8px; z-index: 20; padding: 10px 14px; background: white; color: black; }
+.saltar:focus { left: 8px; }
+@media (max-width: 600px) {
+    .marca { width: 100%; text-align: center; order: -1; }
+    .tarjetas article { box-sizing: border-box; }
+    .redes { flex-wrap: wrap; }
+}
